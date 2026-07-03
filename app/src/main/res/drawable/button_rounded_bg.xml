@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- button_rounded_bg.xml -->
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape android:shape="rectangle">
+            <solid android:color="#4A148C" /> <!-- 눌렀을 때 진한 색 -->
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="#6A1B9A" /> <!-- 기본 색 -->
+            <corners android:radius="12dp" />
+        </shape>
+    </item>
+</selector>

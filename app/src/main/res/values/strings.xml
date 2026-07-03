@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">TermProject</string>
+    <string-array name="language_codes">
+        <item>en</item>
+        <item>es</item>
+        <item>fr</item>
+        <item>de</item>
+        <item>zh</item>
+        <!-- 필요한 언어 코드 추가 -->
+    </string-array>
+</resources>

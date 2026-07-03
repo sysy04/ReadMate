@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="horizontal"
+    android:background="#F6CAC7"
+    android:layout_margin="8dp"
+    android:padding="8dp"
+    android:gravity="center_vertical">
+
+    <!-- 책 아이콘 (대체용) -->
+    <ImageView
+        android:id="@+id/ivBookIcon"
+        android:layout_width="64dp"
+        android:layout_height="90dp"
+        android:src="@android:drawable/ic_menu_gallery"
+        android:layout_marginEnd="8dp" />
+
+    <!-- 텍스트 영역 -->
+    <LinearLayout
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:layout_weight="1">
+
+        <TextView
+            android:id="@+id/tvTitle"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="책 제목"
+            android:textStyle="bold"
+            android:textColor="#2F004F"
+            android:textSize="16sp"
+            android:maxLines="2"
+            android:ellipsize="end" />
+
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="40dp"
+            android:orientation="horizontal"
+            android:gravity="left">
+
+            <!-- 별점 -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:paddingTop="5dp"
+                android:text="별점: "
+                android:textSize="12sp"
+                android:layout_gravity="center" />
+
+            <RatingBar
+                android:id="@+id/ratingBar"
+                android:layout_width="wrap_content"
+                android:layout_height="40dp"
+                android:numStars="5"
+                android:stepSize="1"
+                android:scaleX="0.5"
+                android:scaleY="0.5"
+                android:isIndicator="true"
+                android:layout_marginEnd="0dp"
+                android:layout_marginStart="0dp"/>
+        </LinearLayout>
+
+        <TextView
+            android:id="@+id/tvContent"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="리뷰 내용"
+            android:textSize="12sp"
+            android:layout_marginTop="4dp"
+            android:maxLines="5"
+            android:ellipsize="end" />
+
+        <Button
+            android:id="@+id/btnReviewDelete"
+            android:layout_width="80dp"
+            android:layout_height="40dp"
+            android:text="삭제"
+            android:backgroundTint="#D9534F"
+            android:textColor="#FFFFFF"
+            android:textSize="12sp"
+            android:layout_marginStart="8dp"
+            android:layout_gravity="right"/>
+
+    </LinearLayout>
+</LinearLayout>
