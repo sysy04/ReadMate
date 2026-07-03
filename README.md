@@ -97,7 +97,3 @@ ReadMate is a smart reading-log Android app that supports book search, wishlist/
 - Firebase Authentication/DB setup for signup, login, and bookshelf data management
 - Book search feature integration using the Naver Book Search API
 - Book information translation using the Google Translate API
-
-## License
-
-TBD
